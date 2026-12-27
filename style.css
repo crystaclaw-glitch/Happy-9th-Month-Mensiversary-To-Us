@@ -74,3 +74,12 @@ button{font-family:inherit;cursor:pointer}
 .fi.f .ff{visibility:hidden}
 .fi.f .fb{visibility:visible}
 .ff *,.fb *{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+
+/* revisi */
+html,body{background:#1c49a4}.iss,.sb,.ft,.hd h1 span,.hd h1 b,.fd{color:var(--cr)}.iss{letter-spacing:.14em}
+.t1,.t4,.t5{background:#009B97}.t2,.t3,.t6{background:var(--cr)}.t2,.t6{color:var(--bu)}.t5{color:var(--cr)}
+.t1 img{max-height:74%;width:auto;max-width:80%}
+.v1 .vis::before,.v1 .paper::before{background:var(--cr)}
+.v2 .chp{color:var(--ch);border-color:var(--ch)}.v2 .chp.on{background:var(--ch);color:var(--cr)}
+.lbn{background:var(--ch);color:var(--cr)}.rq{color:var(--ch)}.rl li.on p,.rq.on p{max-height:2000px}
+.t2 .fm,.t6 img{width:auto;height:70%}
